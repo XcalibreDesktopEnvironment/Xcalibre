@@ -63,7 +63,7 @@ but is made into a widget via adding it to widgets.xml
 
 **Fully designable via 32-bit bitmap files**
 - [x] Window decorations
-- [ ] Active window decorations
+- [x] Active window decorations
 - [x] Taskbar decorations
 - [ ] Popup menu decorations
 - [ ] Hint window decorations
@@ -78,7 +78,7 @@ but is made into a widget via adding it to widgets.xml
 - [x] Designable
 - [x] Can float
 - [x] Auto-hidable 
-- [ ] Optionally individual taskbars can have their own decorations
+- [x] Optionally individual taskbars can have their own decorations
 - [x] Any GUI or TUI application can be a taskbar widget 
 
 **Entirely scriptable desktop context menu, literally every part of it**
@@ -131,7 +131,6 @@ but is made into a widget via adding it to widgets.xml
 - [x] Wildcard filter searching
 - [x] Address buttons can optionally be right-clicked to display a text field in their place
 - [x] XPPFileManager control for X++ allows you to place one in an application either as a child window or with redirected graphics and input for full control over the background
-
 
 **Xcalibre will come with its own C++ GUI toolkit called X++**
 - [x] There are already a ton of libraries added to this, pragmatic libraries, I could go on for probably an hour about this so far.

@@ -15,7 +15,7 @@ Below are a list of features.
 - [x] Keybindable by calling xcalibre -desktop n, where n represents the number of screen sizes to automatically position the desktop
 
 **Rendering is done on the GPU with OpenGL**
-- [x] FPS control via general.xml
+- //[x] FPS control via general.xml (no longer needed)
 - [x] VSync control via general.xml
 
 **Xcalibind, Xcalibre's keybind program**
@@ -28,10 +28,11 @@ keybinds to be multi-part, persisting until a keybind is detected where it is to
 - [x] Any key on the keyboard is bindable.
 - [x] Console window to show the output of your scripts, can be used for quick notes.
 
-**Xdialibre, Xcalibind's dialog program**
+**Xcalibox, Xcalibre's dialog program**
 - [x] Fully integratable into your scripts and programs
 - [x] Message box dialog
 - [x] User input dialog
+- [x] Simple popup context menu
 - [ ] Font selection dialog
 - [ ] Color selection dialog
    - [ ] Will display colors as HTML, Hex, unsigned 32-bit integers, and unsigned bytes
@@ -40,7 +41,6 @@ keybinds to be multi-part, persisting until a keybind is detected where it is to
 - [ ] Open file dialog
 - [ ] Save file dialog
 - [ ] File Properties dialog
-- [ ] Simple popup context menu
 
 
 **Xcalidoc, Xcalibre's user manual program**
